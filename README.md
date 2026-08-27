@@ -2,6 +2,12 @@
 
 Aplicación móvil desarrollada con **Ionic Framework** y **Angular** que implementa un menú lateral (Side Menu) con tres opciones de navegación: Inicio, Información Personal y Contacto.
 
+[![Ionic](https://img.shields.io/badge/Ionic-8.x-3880FF?style=for-the-badge&logo=ionic&logoColor=white)](https://ionicframework.com)
+[![Angular](https://img.shields.io/badge/Angular-20.x-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://angular.io)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.9.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Capacitor](https://img.shields.io/badge/Capacitor-8.x-119EFF?style=for-the-badge&logo=capacitor&logoColor=white)](https://capacitorjs.com)
+[![Node.js](https://img.shields.io/badge/Node.js-18+-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org)
+
 ---
 
 ## 📋 Descripción del Proyecto
@@ -21,10 +27,12 @@ Esta aplicación fue desarrollada como parte de una evaluación académica para 
 
 | Tecnología | Versión | Descripción |
 |------------|---------|-------------|
-| Ionic Framework | 8.x | Framework para desarrollo de aplicaciones móviles híbridas |
-| Angular | 18.x | Framework de desarrollo frontend de Google |
-| TypeScript | 5.x | Lenguaje de programación tipado basado en JavaScript |
-| Node.js | 18.x | Entorno de ejecución de JavaScript |
+| **Ionic Framework** | `8.x` | Framework para desarrollo de aplicaciones móviles híbridas |
+| **Angular** | `20.x` | Framework de desarrollo frontend de Google (Core, Router, Forms, etc.) |
+| **TypeScript** | `5.9.x` | Lenguaje de programación tipado basado en JavaScript |
+| **Capacitor** | `8.x` | Capa de acceso nativo para convertir la app web en móvil |
+| **Ionicons** | `7.x` | Librería de iconos oficial de Ionic |
+| **Node.js** | `18+` | Entorno de ejecución de JavaScript (Requisito previo) |
 
 ---
 
